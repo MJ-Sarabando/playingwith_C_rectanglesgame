@@ -1,0 +1,132 @@
+# C/C++ Build Artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Object files directory
+obj/
+build/
+dist/
+
+# Compiled executables
+rectangle-system
+rectangle_system
+rectangles
+retangulos
+RetangulosManipulator
+
+# Debug symbols and core dumps
+*.dSYM/
+*.su
+*.idb
+*.pdb
+core
+vgcore.*
+
+# Temporary files
+*.tmp
+*.temp
+*~
+*.swp
+*.swo
+*#
+
+# IDE and Editor files
+.vscode/
+.vs/
+*.vcxproj*
+*.sln
+*.suo
+*.user
+.idea/
+*.iml
+
+# Code::Blocks
+*.cbp
+*.depend
+*.layout
+
+# Dev-C++
+*.dev
+
+# Xcode
+*.xcodeproj
+*.xcworkspace
+
+# Eclipse CDT
+.metadata
+.project
+.cproject
+.settings/
+
+# Visual Studio
+Debug/
+Release/
+x64/
+.vs/
+
+# Makefiles generated
+Makefile.bak
+
+# Static analysis outputs
+cppcheck-report.xml
+*.sarif
+
+# Valgrind outputs
+valgrind-out.txt
+massif.out.*
+callgrind.out.*
+
+# Documentation generated
+docs/html/
+docs/latex/
+docs/xml/
+*.dox
+
+# System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Archive files (unless needed)
+*.zip
+*.tar.gz
+*.tar.bz2
+*.7z
+*.rar
+
+# Log files
+*.log
+logs/
+
+# Test outputs
+test_results.txt
+coverage/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Package manager files (if using)
+vcpkg_installed/
+conan.lock
+.conan/
+
+# Local configuration
+config.local
+.env
+.env.local
+
+# Installation prefix
+/usr/local/
